@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ns7:payload xmlns="http://datex2.eu/schema/3/common" xmlns:ns3="http://datex2.eu/schema/3/locationReferencing" xmlns:ns4="http://datex2.eu/schema/3/locationExtension" xmlns:ns5="http://datex2.eu/schema/3/facilities" xmlns:ns6="http://datex2.eu/schema/3/energyInfrastructure" xmlns:ns7="http://datex2.eu/schema/3/d2Payload" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="ns6:EnergyInfrastructureTablePublication" lang="pt" modelBaseVersion="3">
+  <publicationTime>2026-12-07T03:00:04.083Z</publicationTime>
+  <publicationCreator>
+    <country>PT</country>
+    <nationalIdentifier>MOBIE</nationalIdentifier>
+  </publicationCreator>
+  <ns6:energyInfrastructureTable id="1" version="1">
+    <ns6:energyInfrastructureSite id="EDP-FND-00017" version="1">
+      <ns5:name>
+        <values>
+          <value lang="pt-pt">Fundão Parque</value>
+        </values>
+      </ns5:name>
+      <ns5:externalIdentifier>FND-00017</ns5:externalIdentifier>
+      <ns5:lastUpdated>2026-12-07T02:58:29.805Z</ns5:lastUpdated>
+      <ns5:operatingHours xsi:type="ns5:OpenAllHours"/>
+      <ns5:locationReference xsi:type="ns3:PointLocation">
+        <ns3:_locationReferenceExtension>
+          <ns3:facilityLocation>
+            <ns4:address>
+              <ns4:postcode>6230-292</ns4:postcode>
+              <ns4:city>
+                <values>
+                  <value lang="pt-pt">Fundão</value>
+                </values>
+              </ns4:city>
+              <ns4:countryCode>PT</ns4:countryCode>
+              <ns4:addressLine order="0">
+                <ns4:type>street</ns4:type>
+                <ns4:text>
+                  <values>
+                    <value lang="pt-pt">Rua da Estação</value>
+                  </values>
+                </ns4:text>
+              </ns4:addressLine>
+            </ns4:address>
+          </ns3:facilityLocation>
+        </ns3:_locationReferenceExtension>
+        <ns3:pointByCoordinates>
+          <ns3:pointCoordinates>
+            <ns3:latitude>40.1375</ns3:latitude>
+            <ns3:longitude>-7.5008</ns3:longitude>
+          </ns3:pointCoordinates>
+        </ns3:pointByCoordinates>
+      </ns5:locationReference>
+      <ns5:operator xsi:type="ns5:OrganisationSpecification" id="EDP" version="1">
+        <ns5:name>
+          <values>
+            <value lang="pt-pt">EDP Comercial</value>
+          </values>
+        </ns5:name>
+        <ns5:linkToGeneralInformation>https://www.edp.pt</ns5:linkToGeneralInformation>
+        <ns5:nationalOrganisationNumber>EDP</ns5:nationalOrganisationNumber>
+        <ns5:organisationUnit>
+          <ns5:contactInformation>
+            <ns5:telephoneNumber>800100011</ns5:telephoneNumber>
+          </ns5:contactInformation>
+        </ns5:organisationUnit>
+      </ns5:operator>
+      <ns6:energyInfrastructureStation id="EDP-FND-00017" version="1">
+        <ns6:authenticationAndIdentificationMethods>rfid</ns6:authenticationAndIdentificationMethods>
+        <ns6:authenticationAndIdentificationMethods>apps</ns6:authenticationAndIdentificationMethods>
+        <ns6:refillPoint xsi:type="ns6:ElectricChargingPoint" id="FND-00017-1" version="1">
+          <ns5:externalIdentifier>PT*EDP*E*FND*00017*1</ns5:externalIdentifier>
+          <ns6:usageType>electricVehicle</ns6:usageType>
+          <ns6:connector>
+            <ns6:connectorType>iec62196T2COMBO</ns6:connectorType>
+            <ns6:chargingMode>mode4DC</ns6:chargingMode>
+            <ns6:connectorFormat>cableMode3</ns6:connectorFormat>
+            <ns6:maxPowerAtSocket>50000.0</ns6:maxPowerAtSocket>
+            <ns6:voltage>500.0</ns6:voltage>
+            <ns6:maximumCurrent>125.0</ns6:maximumCurrent>
+          </ns6:connector>
+          <ns6:electricEnergyMix energyMixIndex="1">
+            <ns6:isGreenEnergy>true</ns6:isGreenEnergy>
+          </ns6:electricEnergyMix>
+        </ns6:refillPoint>
+        <ns6:refillPoint xsi:type="ns6:ElectricChargingPoint" id="FND-00017-2" version="1">
+          <ns5:externalIdentifier>PT*EDP*E*FND*00017*2</ns5:externalIdentifier>
+          <ns6:usageType>electricVehicle</ns6:usageType>
+          <ns6:connector>
+            <ns6:connectorType>iec62196T2</ns6:connectorType>
+            <ns6:chargingMode>mode3AC3p</ns6:chargingMode>
+            <ns6:connectorFormat>socket</ns6:connectorFormat>
+            <ns6:maxPowerAtSocket>22000.0</ns6:maxPowerAtSocket>
+            <ns6:voltage>400.0</ns6:voltage>
+            <ns6:maximumCurrent>32.0</ns6:maximumCurrent>
+          </ns6:connector>
+          <ns6:electricEnergyMix energyMixIndex="1">
+            <ns6:isGreenEnergy>true</ns6:isGreenEnergy>
+          </ns6:electricEnergyMix>
+        </ns6:refillPoint>
+      </ns6:energyInfrastructureStation>
+    </ns6:energyInfrastructureSite>
+
+    <ns6:energyInfrastructureSite id="EZC-AMD-00051" version="1">
+      <ns5:name>
+        <values>
+          <value lang="pt-pt">AMD-00051</value>
+        </values>
+      </ns5:name>
+      <ns5:lastUpdated>2026-12-07T02:58:29.805Z</ns5:lastUpdated>
+      <ns5:operatingHours xsi:type="ns5:OperatingHoursSpecification">
+        <ns5:overallPeriod>
+          <overallStartTime>2022-08-24T09:26:54.524Z</overallStartTime>
+          <validPeriod>
+            <recurringTimePeriodOfDay>
+              <startTimeOfPeriod>07:30:00.000</startTimeOfPeriod>
+              <endTimeOfPeriod>21:00:00.000</endTimeOfPeriod>
+            </recurringTimePeriodOfDay>
+            <applicableDay>monday</applicableDay>
+            <applicableDay>tuesday</applicableDay>
+            <applicableDay>wednesday</applicableDay>
+            <applicableDay>thursday</applicableDay>
+            <applicableDay>friday</applicableDay>
+          </validPeriod>
+        </ns5:overallPeriod>
+      </ns5:operatingHours>
+      <ns5:locationReference xsi:type="ns3:PointLocation">
+        <ns3:_locationReferenceExtension>
+          <ns3:facilityLocation>
+            <ns4:address>
+              <ns4:postcode>2650-114</ns4:postcode>
+              <ns4:city>
+                <values>
+                  <value lang="pt-pt">Amadora</value>
+                </values>
+              </ns4:city>
+              <ns4:addressLine order="0">
+                <ns4:type>street</ns4:type>
+                <ns4:text>
+                  <values>
+                    <value lang="pt-pt">Estrada Santo Eloi, 25</value>
+                  </values>
+                </ns4:text>
+              </ns4:addressLine>
+            </ns4:address>
+          </ns3:facilityLocation>
+        </ns3:_locationReferenceExtension>
+        <ns3:pointByCoordinates>
+          <ns3:pointCoordinates>
+            <ns3:latitude>38.78791</ns3:latitude>
+            <ns3:longitude>-9.226767</ns3:longitude>
+          </ns3:pointCoordinates>
+        </ns3:pointByCoordinates>
+      </ns5:locationReference>
+      <ns5:operator xsi:type="ns5:OrganisationSpecification" id="EZC3" version="1">
+        <ns5:name>
+          <values>
+            <value lang="pt-pt">EZ - CHARG3, Lda</value>
+          </values>
+        </ns5:name>
+        <ns5:linkToGeneralInformation>https://ez-charg3.com</ns5:linkToGeneralInformation>
+        <ns5:nationalOrganisationNumber>EZC3</ns5:nationalOrganisationNumber>
+        <ns5:organisationUnit>
+          <ns5:contactInformation>
+            <ns5:telephoneNumber>918590002</ns5:telephoneNumber>
+          </ns5:contactInformation>
+        </ns5:organisationUnit>
+      </ns5:operator>
+      <ns6:energyInfrastructureStation id="EZC-AMD-00051" version="1">
+        <ns6:authenticationAndIdentificationMethods>apps</ns6:authenticationAndIdentificationMethods>
+        <ns6:refillPoint xsi:type="ns6:ElectricChargingPoint" id="AMD-00051-1" version="1">
+          <ns5:externalIdentifier>PT*EZC*E*AMD*00051*1</ns5:externalIdentifier>
+          <ns6:connector>
+            <ns6:connectorType>iec62196T2</ns6:connectorType>
+            <ns6:chargingMode>mode3AC3p</ns6:chargingMode>
+            <ns6:connectorFormat>socket</ns6:connectorFormat>
+            <ns6:maxPowerAtSocket>22000.0</ns6:maxPowerAtSocket>
+            <ns6:voltage>400.0</ns6:voltage>
+            <ns6:maximumCurrent>32.0</ns6:maximumCurrent>
+          </ns6:connector>
+          <ns6:electricEnergyMix energyMixIndex="1">
+            <ns6:isGreenEnergy>false</ns6:isGreenEnergy>
+          </ns6:electricEnergyMix>
+        </ns6:refillPoint>
+      </ns6:energyInfrastructureStation>
+    </ns6:energyInfrastructureSite>
+
+    <ns6:energyInfrastructureSite id="SGM-GMR-00022" version="1">
+      <ns5:name>
+        <values>
+          <value lang="pt-pt">Guimarães</value>
+        </values>
+      </ns5:name>
+      <ns5:lastUpdated>2026-12-06T12:00:00.000Z</ns5:lastUpdated>
+      <ns5:locationReference xsi:type="ns3:PointLocation">
+        <ns3:_locationReferenceExtension>
+          <ns3:facilityLocation>
+            <ns4:address>
+              <ns4:postcode>4800-100</ns4:postcode>
+              <ns4:city>
+                <values>
+                  <value lang="pt-pt">Guimarães</value>
+                </values>
+              </ns4:city>
+              <ns4:addressLine order="0">
+                <ns4:type>street</ns4:type>
+                <ns4:text>
+                  <values>
+                    <value lang="pt-pt">Alameda Dr. Alfredo Pimenta</value>
+                  </values>
+                </ns4:text>
+              </ns4:addressLine>
+            </ns4:address>
+          </ns3:facilityLocation>
+        </ns3:_locationReferenceExtension>
+        <ns3:pointByCoordinates>
+          <ns3:pointCoordinates>
+            <ns3:latitude>41.444</ns3:latitude>
+            <ns3:longitude>-8.292</ns3:longitude>
+          </ns3:pointCoordinates>
+        </ns3:pointByCoordinates>
+      </ns5:locationReference>
+      <ns5:operator xsi:type="ns5:OrganisationSpecification" id="SGM" version="1">
+        <ns5:name>
+          <values>
+            <value lang="pt-pt">Powerdot</value>
+          </values>
+        </ns5:name>
+        <ns5:nationalOrganisationNumber>SGM</ns5:nationalOrganisationNumber>
+      </ns5:operator>
+      <ns6:energyInfrastructureStation id="SGM-GMR-00022" version="1">
+        <ns6:refillPoint xsi:type="ns6:ElectricChargingPoint" id="GMR-00022-01" version="1">
+          <ns6:connector>
+            <ns6:connectorType>iec62196T2COMBO</ns6:connectorType>
+            <ns6:chargingMode>mode4DC</ns6:chargingMode>
+            <ns6:connectorFormat>cableMode3</ns6:connectorFormat>
+            <ns6:maxPowerAtSocket>120000.0</ns6:maxPowerAtSocket>
+            <ns6:voltage>1000.0</ns6:voltage>
+            <ns6:maximumCurrent>200.0</ns6:maximumCurrent>
+          </ns6:connector>
+        </ns6:refillPoint>
+      </ns6:energyInfrastructureStation>
+    </ns6:energyInfrastructureSite>
+  </ns6:energyInfrastructureTable>
+</ns7:payload>
