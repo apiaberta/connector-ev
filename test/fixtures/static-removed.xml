@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ns7:payload xmlns="http://datex2.eu/schema/3/common" xmlns:ns3="http://datex2.eu/schema/3/locationReferencing" xmlns:ns4="http://datex2.eu/schema/3/locationExtension" xmlns:ns5="http://datex2.eu/schema/3/facilities" xmlns:ns6="http://datex2.eu/schema/3/energyInfrastructure" xmlns:ns7="http://datex2.eu/schema/3/d2Payload" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="ns6:EnergyInfrastructureTablePublication" lang="pt" modelBaseVersion="3">
+  <publicationTime>2026-12-08T03:00:00.000Z</publicationTime>
+  <ns6:energyInfrastructureTable id="1" version="1">
+    <ns6:energyInfrastructureSite id="EDP-FND-00017" version="1">
+      <ns5:name>
+        <values>
+          <value lang="pt-pt">Fundão Parque</value>
+        </values>
+      </ns5:name>
+      <ns5:lastUpdated>2026-12-08T02:00:00.000Z</ns5:lastUpdated>
+      <ns5:locationReference xsi:type="ns3:PointLocation">
+        <ns3:_locationReferenceExtension>
+          <ns3:facilityLocation>
+            <ns4:address>
+              <ns4:postcode>6230-292</ns4:postcode>
+              <ns4:city>
+                <values>
+                  <value lang="pt-pt">Fundão</value>
+                </values>
+              </ns4:city>
+              <ns4:addressLine order="0">
+                <ns4:type>street</ns4:type>
+                <ns4:text>
+                  <values>
+                    <value lang="pt-pt">Rua da Estação</value>
+                  </values>
+                </ns4:text>
+              </ns4:addressLine>
+            </ns4:address>
+          </ns3:facilityLocation>
+        </ns3:_locationReferenceExtension>
+        <ns3:pointByCoordinates>
+          <ns3:pointCoordinates>
+            <ns3:latitude>40.1375</ns3:latitude>
+            <ns3:longitude>-7.5008</ns3:longitude>
+          </ns3:pointCoordinates>
+        </ns3:pointByCoordinates>
+      </ns5:locationReference>
+      <ns5:operator xsi:type="ns5:OrganisationSpecification">
+        <ns5:name>
+          <values>
+            <value lang="pt-pt">EDP Comercial</value>
+          </values>
+        </ns5:name>
+        <ns5:nationalOrganisationNumber>EDP</ns5:nationalOrganisationNumber>
+      </ns5:operator>
+      <ns6:energyInfrastructureStation id="EDP-FND-00017" version="1">
+        <ns6:refillPoint xsi:type="ns6:ElectricChargingPoint" id="FND-00017-1" version="1">
+          <ns6:connector>
+            <ns6:connectorType>iec62196T2COMBO</ns6:connectorType>
+            <ns6:chargingMode>mode4DC</ns6:chargingMode>
+            <ns6:connectorFormat>cableMode3</ns6:connectorFormat>
+            <ns6:maxPowerAtSocket>50000.0</ns6:maxPowerAtSocket>
+            <ns6:voltage>500.0</ns6:voltage>
+            <ns6:maximumCurrent>125.0</ns6:maximumCurrent>
+          </ns6:connector>
+        </ns6:refillPoint>
+      </ns6:energyInfrastructureStation>
+    </ns6:energyInfrastructureSite>
+  </ns6:energyInfrastructureTable>
+</ns7:payload>
